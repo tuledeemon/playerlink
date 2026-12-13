@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "playerlink",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "Player Link",
   "description": "Link up with a friend who also has the mod: send a link request, and once accepted you can both see each other live at all times — as heads on Xaero\u0027s Minimap/World Map and in an always-on on-screen tracker. Positions are shared privately through the server\u0027s whisper system; control messages are hidden from chat.",
   "authors": [
